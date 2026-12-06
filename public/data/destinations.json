@@ -1,0 +1,50 @@
+[
+  {
+    "id": "goa",
+    "name": "Goa",
+    "displayName": "Goa",
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "center": [
+      74.12,
+      15.3
+    ],
+    "zoom": 9.5,
+    "bounds": [
+      [
+        73.65,
+        14.88
+      ],
+      [
+        74.35,
+        15.82
+      ]
+    ],
+    "regions": [
+      "North Goa",
+      "South Goa",
+      "Kushavati"
+    ],
+    "placesPath": "data/goa/places.json",
+    "geojson": "data/goa/places.geojson",
+    "metadata": "data/goa/metadata.json",
+    "categories": [
+      "beach",
+      "heritage",
+      "fort",
+      "nature",
+      "viewpoint",
+      "park",
+      "food",
+      "cafe",
+      "nightlife",
+      "art",
+      "market",
+      "adventure",
+      "wellness",
+      "shopping",
+      "attraction"
+    ]
+  }
+]

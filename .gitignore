@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.log
+
+# Optional geographic import environment
+.venv/
+__pycache__/

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "north-day",
+    "title": "One day in North Goa",
+    "description": "A fort, two beaches and a café around the Anjuna headland.",
+    "tags": [
+      "beach",
+      "fort"
+    ],
+    "days": [
+      {
+        "title": "Vagator and Anjuna",
+        "placeIds": [
+          "osm-relation-15959326",
+          "osm-way-90307703",
+          "osm-way-128565248",
+          "osm-node-12238203255"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "south-day",
+    "title": "One day on the southern coast",
+    "description": "Walk three stretches of sand around Canacona.",
+    "tags": [
+      "beach",
+      "relaxing"
+    ],
+    "days": [
+      {
+        "title": "Canacona beaches",
+        "placeIds": [
+          "osm-way-128594641",
+          "osm-relation-8111859",
+          "osm-way-128594643"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "three-day",
+    "title": "Three-day Goa adventure",
+    "description": "Combine Panaji, the northern headlands and island villages.",
+    "tags": [
+      "heritage",
+      "beach",
+      "nature"
+    ],
+    "days": [
+      {
+        "title": "Along the Mandovi",
+        "placeIds": [
+          "osm-node-1687185066",
+          "osm-node-10748625300",
+          "osm-way-194550880"
+        ]
+      },
+      {
+        "title": "Vagator and Anjuna",
+        "placeIds": [
+          "osm-relation-15959326",
+          "osm-way-90307703",
+          "osm-way-128565248",
+          "osm-node-12238203255"
+        ]
+      },
+      {
+        "title": "Old Goa and Divar",
+        "placeIds": [
+          "osm-relation-3569663",
+          "osm-relation-17864734"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "beach-weekend",
+    "title": "Weekend beach escape",
+    "description": "Spend a day around Vagator and another in Candolim.",
+    "tags": [
+      "coast",
+      "beach"
+    ],
+    "days": [
+      {
+        "title": "Vagator and Anjuna",
+        "placeIds": [
+          "osm-relation-15959326",
+          "osm-way-90307703",
+          "osm-way-128565248",
+          "osm-node-12238203255"
+        ]
+      },
+      {
+        "title": "Candolim coast",
+        "placeIds": [
+          "osm-relation-6411419",
+          "osm-way-128565250",
+          "osm-way-366205885"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "five-day",
+    "title": "Five days across Goa",
+    "description": "Start on the northern shore, follow the Mandovi and finish on the southern coast.",
+    "tags": [
+      "culture",
+      "beach",
+      "nature"
+    ],
+    "days": [
+      {
+        "title": "Vagator and Anjuna",
+        "placeIds": [
+          "osm-relation-15959326",
+          "osm-way-90307703",
+          "osm-way-128565248",
+          "osm-node-12238203255"
+        ]
+      },
+      {
+        "title": "Along the Mandovi",
+        "placeIds": [
+          "osm-node-1687185066",
+          "osm-node-10748625300",
+          "osm-way-194550880"
+        ]
+      },
+      {
+        "title": "Old Goa and Divar",
+        "placeIds": [
+          "osm-relation-3569663",
+          "osm-relation-17864734"
+        ]
+      },
+      {
+        "title": "Salcete markets and art",
+        "placeIds": [
+          "osm-node-1889370739",
+          "osm-node-4270037210",
+          "osm-way-397058623"
+        ]
+      },
+      {
+        "title": "Canacona beaches",
+        "placeIds": [
+          "osm-way-128594641",
+          "osm-relation-8111859",
+          "osm-way-128594643"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "budget",
+    "title": "Markets and the shore",
+    "description": "Shape a low-spend day around the market and beach in Candolim. Confirm fares and any admission locally.",
+    "tags": [
+      "market",
+      "beach",
+      "budget"
+    ],
+    "days": [
+      {
+        "title": "Candolim",
+        "placeIds": [
+          "osm-way-366205885",
+          "osm-way-128565250"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "nightlife",
+    "title": "Evenings in North Goa",
+    "description": "Explore the Bardez coast one evening and Panaji the next. Verify each venue’s opening hours.",
+    "tags": [
+      "nightlife",
+      "food"
+    ],
+    "days": [
+      {
+        "title": "Bardez after dark",
+        "placeIds": [
+          "osm-way-128565248",
+          "osm-node-12238203255",
+          "osm-node-11687092635"
+        ]
+      },
+      {
+        "title": "Panaji evening",
+        "placeIds": [
+          "osm-node-1687185066",
+          "osm-node-10748625300",
+          "osm-node-13413143897"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "heritage",
+    "title": "Heritage and architecture",
+    "description": "Compare the fortified river mouth, churches and homes of Panaji and Old Goa.",
+    "tags": [
+      "heritage",
+      "architecture"
+    ],
+    "days": [
+      {
+        "title": "Along the Mandovi",
+        "placeIds": [
+          "osm-node-1687185066",
+          "osm-node-10748625300",
+          "osm-way-194550880"
+        ]
+      },
+      {
+        "title": "Old Goa and Divar",
+        "placeIds": [
+          "osm-relation-3569663",
+          "osm-relation-17864734"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "nature",
+    "title": "Islands and birdlife",
+    "description": "Visit the Chorao bird sanctuary and Divar Island over two days. Confirm ferry and reserve access locally.",
+    "tags": [
+      "nature",
+      "photography"
+    ],
+    "days": [
+      {
+        "title": "Chorao and Panaji",
+        "placeIds": [
+          "osm-relation-19107932",
+          "osm-node-1687185066"
+        ]
+      },
+      {
+        "title": "Divar",
+        "placeIds": [
+          "osm-relation-17864734"
+        ]
+      }
+    ],
+    "attribution": "Roam editorial selection"
+  }
+]

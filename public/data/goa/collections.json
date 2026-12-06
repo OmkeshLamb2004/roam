@@ -1,0 +1,105 @@
+[
+  {
+    "id": "coast",
+    "title": "The Goan coast",
+    "description": "Trace the sand from the headlands at Vagator to the wide bay at Palolem.",
+    "tags": [
+      "beach",
+      "coast",
+      "photography"
+    ],
+    "placeIds": [
+      "osm-way-90307703",
+      "osm-way-128565248",
+      "osm-way-1329002773",
+      "osm-way-128594641",
+      "osm-relation-8111859",
+      "osm-way-128594643"
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "heritage",
+    "title": "Forts, lanes and churches",
+    "description": "Visit the forts along the Mandovi and compare them with the streets of Panaji and the basilica in Old Goa.",
+    "tags": [
+      "heritage",
+      "architecture",
+      "culture"
+    ],
+    "placeIds": [
+      "osm-node-1687185066",
+      "osm-relation-3569663",
+      "osm-way-194550880",
+      "osm-relation-6411419",
+      "osm-relation-15967276"
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "river",
+    "title": "Along the Mandovi",
+    "description": "Pair a river island with Chorao’s bird sanctuary and a stop in Panaji.",
+    "tags": [
+      "river",
+      "nature",
+      "birdwatching"
+    ],
+    "placeIds": [
+      "osm-relation-17864734",
+      "osm-relation-19107932",
+      "osm-node-1687185066",
+      "osm-way-194550880"
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "food",
+    "title": "Markets and coffee",
+    "description": "Build a morning around a market, then pause for coffee in Panaji or Anjuna.",
+    "tags": [
+      "food",
+      "cafe",
+      "market"
+    ],
+    "placeIds": [
+      "osm-node-1889370739",
+      "osm-way-366205885",
+      "osm-node-10748625300",
+      "osm-node-12238203255"
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "southern-shores",
+    "title": "Slow days by the sea",
+    "description": "Four southern beach stops for an unhurried coastal stay.",
+    "tags": [
+      "beach",
+      "relaxing"
+    ],
+    "placeIds": [
+      "osm-way-128594641",
+      "osm-relation-8111859",
+      "osm-relation-8103116",
+      "osm-way-128594643"
+    ],
+    "attribution": "Roam editorial selection"
+  },
+  {
+    "id": "museums",
+    "title": "Art and everyday life",
+    "description": "Explore Goa’s visual arts, rural material culture and aviation history.",
+    "tags": [
+      "art",
+      "museum",
+      "culture"
+    ],
+    "placeIds": [
+      "osm-way-1156762018",
+      "osm-node-4270037210",
+      "osm-way-280416231"
+    ],
+    "attribution": "Roam editorial selection"
+  }
+]

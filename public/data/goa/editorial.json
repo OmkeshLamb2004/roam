@@ -1,0 +1,56 @@
+{
+  "osm-relation-8111859": {
+    "description": "Two headlands frame this sandy bay on the Arabian Sea. Fishing boats share the shore with beach shacks.",
+    "tags": [
+      "coast",
+      "photography"
+    ],
+    "reference": "https://goa-tourism.com/beach/palolem/"
+  },
+  "osm-node-1687185066": {
+    "description": "Follow the public lanes through this Panaji neighbourhood to see tiled roofs, painted façades and Goan domestic architecture.",
+    "tags": [
+      "architecture",
+      "photography",
+      "culture"
+    ],
+    "reference": "https://goa-tourism.com/popular-destination/experience-fontainhas/",
+    "locality": "Panaji"
+  },
+  "osm-node-1241285499": {
+    "description": "Dudhsagar tumbles through the forest of Bhagwan Mahavir Sanctuary. Check access arrangements with the forest department before travelling.",
+    "tags": [
+      "waterfall",
+      "nature",
+      "photography"
+    ],
+    "reference": "https://goa-tourism.com/wildlife/bhagwan-mahavir-sanctuary/"
+  },
+  "osm-relation-15959326": {
+    "description": "Laterite walls trace a ridge overlooking the Chapora River and the beaches around Vagator.",
+    "tags": [
+      "sunset",
+      "heritage",
+      "photography"
+    ],
+    "reference": "https://goa-tourism.com/fort/chapora-fort/"
+  },
+  "osm-relation-3569663": {
+    "description": "Part of the UNESCO-listed churches and convents of Old Goa, this basilica houses the tomb of St Francis Xavier.",
+    "tags": [
+      "architecture",
+      "culture",
+      "heritage"
+    ],
+    "locality": "Old Goa",
+    "reference": "https://whc.unesco.org/en/list/234/"
+  },
+  "osm-relation-17864734": {
+    "description": "Explore a Mandovi River island with village lanes and a ferry crossing from the mainland.",
+    "tags": [
+      "island",
+      "nature"
+    ],
+    "reference": "https://goa-tourism.com/popular-destination/divar-island/"
+  }
+}

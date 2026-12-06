@@ -1,0 +1,38 @@
+[
+  {
+    "file": "media/goa-coast.webp",
+    "title": "Palolem Beach India",
+    "author": "Martin Frey",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Palolem_Beach_India.jpg#Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palolem_Beach_India.jpg",
+    "changes": "Resized and converted to WebP."
+  },
+  {
+    "file": "media/fontainhas.webp",
+    "title": "Streets of Fontainhas, Panaji (03)",
+    "author": "iMahesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Fontainhas%2C_Panaji_%2803%29.jpg",
+    "changes": "Resized and converted to WebP."
+  },
+  {
+    "file": "media/dudhsagar.webp",
+    "title": "Dudhsagar falls with train",
+    "author": "Samson Joseph",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dudhsagar_falls_with_train.jpg",
+    "changes": "Resized and converted to WebP."
+  },
+  {
+    "file": "media/chapora.webp",
+    "title": "Goa chapora fort view",
+    "author": "Kamesh.joshi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goa_chapora_fort_view.jpg",
+    "changes": "Resized and converted to WebP."
+  }
+]
